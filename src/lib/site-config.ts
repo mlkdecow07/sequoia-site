@@ -376,6 +376,11 @@ export const navigation: NavItem[] = [
   },
   { label: "Testimonials", href: "/testimonials" },
   {
+    label: "Events",
+    href: "#",
+    children: [{ label: "Coming Home", href: "/events/coming-home" }],
+  },
+  {
     label: "Families",
     href: "#",
     children: [
